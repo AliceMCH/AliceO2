@@ -85,18 +85,18 @@ WorkflowSpec defineDataProcessing(ConfigContext const& configcontext)
     auto clrofOnly = configcontext.options().get<bool>("cluster-rof-branch-only");
 
     workflow = o2::mft::reco_workflow::getWorkflow(
-        useMC,
-        doStag,
-        useGeom,
-        extDigits,
-        extClusters,
-        clrofOnly,
-        disableRootOutput,
-        runAssessment,
-        processGen,
-        runTracking,
-        nThreads,
-        runTracks2Records);
+      useMC,
+      doStag,
+      useGeom,
+      extDigits,
+      extClusters,
+      clrofOnly,
+      disableRootOutput,
+      runAssessment,
+      processGen,
+      runTracking,
+      nThreads,
+      runTracks2Records);
   }
 
   o2::raw::HBFUtilsInitializer hbfInitializer(configcontext, workflow);
